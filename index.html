@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff1f4">
+  <meta name="description" content="A little place made with love for darling and naqeef.">
+  <title>For You, Darling ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="floating-hearts" aria-hidden="true">
+    <span>♡</span><span>♥</span><span>♡</span><span>♥</span><span>♡</span><span>♡</span>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#home">D<span>♡</span>N</a>
+    <nav aria-label="Main navigation">
+      <a href="#story">Our story</a>
+      <a href="#gallery">Memories</a>
+      <a href="#letter">A letter</a>
+    </nav>
+    <button class="music-button" id="musicToggle" type="button" aria-pressed="false">
+      <span class="music-icon">♫</span><span id="musicLabel">Play our song</span>
+    </button>
+    <audio id="backgroundMusic" loop>
+      <source src="assets/music/our-song.mp3" type="audio/mpeg">
+      Your browser does not support audio.
+    </audio>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span>✦</span> A little corner of the internet, just for us <span>✦</span></p>
+        <h1>To my favourite<br><em>person,</em> darling.</h1>
+        <p class="hero-subtitle">Every little moment with you becomes a memory I want to keep forever.</p>
+        <a class="primary-button" href="#story">Take a little trip with me <span>♡</span></a>
+        <p class="signature">with love, naqeef</p>
+      </div>
+      <div class="hero-art">
+        <div class="photo-frame hero-frame">
+          <img src="assets/photos/cover.jpg" alt="A favourite photo of darling and naqeef" onerror="this.src='https://placehold.co/700x850/f8dce3/9d536a?text=Add+your+cover+photo'">
+          <span class="tape"></span>
+        </div>
+        <div class="sticker sticker-one">you + me<br>♡ forever</div>
+        <div class="sticker sticker-two">my<br>happy place</div>
+        <span class="sparkle sparkle-one">✧</span><span class="sparkle sparkle-two">✦</span>
+      </div>
+      <a class="scroll-cue" href="#story">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="date-strip">
+      <span>ONE LOVE</span><span class="date-heart">♥</span><span>INFINITE MEMORIES</span><span class="date-heart">♥</span><span>US, ALWAYS</span>
+    </section>
+
+    <section class="section story-section" id="story">
+      <div class="section-heading">
+        <p class="eyebrow">CHAPTER ONE · THE BEGINNING</p>
+        <h2>Our little <em>story</em></h2>
+        <p>Not a fairytale. Something even better — our real story.</p>
+      </div>
+      <div class="story-card">
+        <div class="story-image">
+          <img src="assets/photos/story.jpg" alt="A special moment from our story" onerror="this.src='https://placehold.co/700x700/f6e3e7/9d536a?text=Our+first+memory'">
+        </div>
+        <div class="story-text">
+          <span class="chapter-number">01 / US</span>
+          <h3>And then, there was you.</h3>
+          <p>I don't know exactly when it happened, but somewhere between our conversations, our laughter, and all the little moments, you became someone incredibly special to me.</p>
+          <p>Thank you for being part of my days and for making ordinary moments feel a little more magical. I can't wait to see what we write next.</p>
+          <div class="tiny-heart">♡</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="section-heading">
+        <p class="eyebrow">CHAPTER TWO · LITTLE MOMENTS</p>
+        <h2>Pieces of <em>forever</em></h2>
+        <p>A few snapshots of the memories I never want to forget.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="memory memory-tall"><img src="assets/photos/photo-1.jpg" alt="Memory one" onerror="this.src='https://placehold.co/600x800/f5dce3/9d536a?text=Memory+01'"><figcaption>one of my favourites ♡</figcaption></figure>
+        <figure class="memory memory-small"><img src="assets/photos/photo-2.jpg" alt="Memory two" onerror="this.src='https://placehold.co/600x600/f8e8ec/9d536a?text=Memory+02'"><figcaption>that happy day</figcaption></figure>
+        <figure class="memory memory-small"><img src="assets/photos/photo-3.jpg" alt="Memory three" onerror="this.src='https://placehold.co/600x600/f8e8ec/9d536a?text=Memory+03'"><figcaption>just us being us</figcaption></figure>
+        <figure class="memory memory-wide"><img src="assets/photos/photo-4.jpg" alt="Memory four" onerror="this.src='https://placehold.co/1000x600/f5dce3/9d536a?text=Memory+04'"><figcaption>another moment to keep forever ♡</figcaption></figure>
+      </div>
+      <p class="gallery-note">The best memories are still being made...</p>
+    </section>
+
+    <section class="countdown-section">
+      <div class="countdown-inner">
+        <p class="eyebrow">A DATE TO CELEBRATE</p>
+        <h2>Our anniversary is <em>December 30</em></h2>
+        <p class="countdown-intro">Counting down to another beautiful chapter together.</p>
+        <div class="countdown" aria-label="Countdown to anniversary">
+          <div><strong id="days">--</strong><span>days</span></div>
+          <div><strong id="hours">--</strong><span>hours</span></div>
+          <div><strong id="minutes">--</strong><span>minutes</span></div>
+          <div><strong id="seconds">--</strong><span>seconds</span></div>
+        </div>
+        <p class="countdown-caption" id="countdownCaption">Until our special day ♡</p>
+      </div>
+    </section>
+
+    <section class="section letter-section" id="letter">
+      <div class="section-heading">
+        <p class="eyebrow">CHAPTER THREE · FROM MY HEART</p>
+        <h2>A letter for <em>you</em></h2>
+        <p>Some things are better said from the heart.</p>
+      </div>
+      
+<article class="letter-card">
+  <div class="letter-top">
+    ♡ &nbsp; A LETTER FROM MY HEART &nbsp; ♡
+  </div>
+
+  <p class="letter-greeting">
+    Happy one year anniversary, sayang.
+  </p>
+
+  <p>
+    Even though things between
+    us aren't the same anymore, I still didn't want this day
+    to pass without giving you something and saying what
+    I've been keeping inside.
+  </p>
+
+  <p>
+    I just want to say thank you. Thank you for coming into
+    my life, for all the memories, the laughter, the little
+    moments, and everything we've shared together. Honestly,
+    those moments meant a lot to me, and I'll always be
+    grateful that I got to experience them with you.
+  </p>
+
+  <p>
+    And I'm really sorry. I'm sorry for every time I've hurt
+    you, disappointed you, made you cry, or made you feel
+    like you weren't appreciated enough. I'm sorry for the
+    times I failed to understand you, for not giving you
+    what you deserved, and for all the things I could've
+    done better. I know saying sorry can't change anything
+    that happened, but I genuinely mean it.
+  </p>
+
+  <p>
+    I know we didn't end up the way we once imagined.
+    I used to think we'd have many more anniversaries
+    together, but I guess things don't always go the way
+    we want them to.
+  </p>
+
+  <p>
+    Despite everything, I don't regret meeting you.
+    I'm really glad you came into my life, and I'll always
+    be thankful for all the memories we made together.
+  </p>
+
+  <p>
+    Thank you for everything, sayang. For the love,
+    the laughter, and all the little moments that made
+    me happy. I'm sorry for everything, especially the
+    times I failed to make you feel as loved as you deserved.
+  </p>
+
+  <p>
+    Happy one year, sayang. I love you so, so much.
+    No matter how things turned out, a part of me will
+    always cherish you and the time we shared.
+  </p>
+
+  <p class="letter-signoff">
+    With all my love,
+  </p>
+
+  <p class="letter-name">
+    naqeef <span>♡</span>
+  </p>
+</article>
+
+    </section>
+
+    <section class="surprise-section section">
+      <div class="surprise-card">
+        <span class="surprise-sparkle">✧</span>
+        <p class="eyebrow">P.S. THERE'S ONE MORE THING</p>
+        <h2>A tiny surprise <em>for you</em></h2>
+        <p>Because you deserve a little extra happiness today.</p>
+        <button class="primary-button surprise-button" id="surpriseButton" type="button">Open your surprise <span>♡</span></button>
+        <div class="surprise-message" id="surpriseMessage" hidden>
+          <div class="big-heart">♥</div>
+          <h3>You are my favourite notification, my safest hello, and my sweetest reason to smile.</h3>
+          <p>I love you, darling. Here's to many more chapters together. ♡</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-heart">♡</div>
+    <p>Made with love, just for you.</p>
+    <span>darling & naqeef · 30.12.2026</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
